@@ -1,6 +1,12 @@
 # python-disruptor-example
 
-High-performance concurrent processing examples using the [py-disruptor](https://github.com/pulsepointinc/py-disruptor) library with **Polars**, **fault tolerance**, and **production-ready patterns**.
+High-performance concurrent processing examples using the [py-disruptor](https://github.com/pulsepointinc/py-disruptor) 
+library with **Polars**, **fault tolerance**, and **production-ready patterns**.
+
+```
+pip install git+https://github.com/pulsepointinc/py-disruptor.git@0.
+0.1#egg=py-disruptor==0.0.1
+```
 
 ## 🚀 Quick Start
 
